@@ -1,0 +1,56 @@
+{
+  "name": "Kiln — Tools for game makers",
+  "short_name": "Kiln",
+  "description": "A quiet, local-first toolkit for game makers. Normal maps, seamless noise, channel packing, palettes and sprite atlases — all in your browser.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "browser"],
+  "orientation": "any",
+  "background_color": "#fbfbfa",
+  "theme_color": "#fbfbfa",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["graphics", "productivity", "developer"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Normal maps",
+      "short_name": "Normal",
+      "url": "./#/normal",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Tileable noise",
+      "short_name": "Noise",
+      "url": "./#/noise",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Sprite atlas",
+      "short_name": "Atlas",
+      "url": "./#/atlas",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

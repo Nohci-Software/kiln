@@ -1,0 +1,26 @@
+{
+  "name": "kiln",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A quiet, local-first toolkit for game makers.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "icons": "node scripts/make-icons.mjs"
+  },
+  "keywords": [
+    "game-development",
+    "normal-map",
+    "texture",
+    "sprite-atlas",
+    "palette",
+    "pwa",
+    "canvas"
+  ],
+  "author": "Nohci Software",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
