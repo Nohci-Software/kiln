@@ -98,14 +98,6 @@ The site runs at [http://localhost:4173](http://localhost:4173). Any static file
 npm run icons   # regenerate the PWA icons from scripts/make-icons.mjs
 ```
 
-## Deploy
-
-The repository ships with a GitHub Pages workflow. Once Pages is set to **GitHub Actions** under **Settings → Pages**, every push to `main` publishes the site. (Change the branch in the workflow if your default branch is different.)
-
-```
-https://nohci-software.github.io/kiln/
-```
-
 All asset paths are relative, so Kiln also works from any subdirectory or static host. A service worker requires HTTPS (or `localhost`).
 
 ## Under the hood
